@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 /* ═══════════════════ CONSTANTS ═══════════════════ */
 
@@ -772,5 +773,6 @@ export default function App() {
       </div>
       {showExport&&<ExportModal allData={monthsData} reportsData={reportsData} userName={userName} year={year} theme={theme} onClose={function(){setShowExport(false);}}/>}
       {showSettings&&<SettingsModal userName={userName} setUserName={setUserName} theme={theme} setTheme={setTheme} customCats={customCats} setCustomCats={setCustomCats} hiddenCats={hiddenCats} setHiddenCats={setHiddenCats} onClose={function(){setShowSettings(false);}} onReset={handleReset}/>}
+      <SpeedInsights />
     </div>);
 }
